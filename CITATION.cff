@@ -1,14 +1,16 @@
 cff-version: 1.2.0
 message: "Please cite this software and acknowledge the DOE/NREL field study."
 type: software
-title: "Electric auxiliary heat masks transient losses during reverse-cycle defrost in cold-climate air-source heat pumps"
+title: "How measurement and timing boundaries shape observed heating performance during reverse-cycle defrost in cold-climate air-source heat pumps"
 authors:
   - family-names: Li
     given-names: Changwei
     orcid: "https://orcid.org/0009-0009-3046-1469"
 license: MIT
 keywords:
-  - heat pumps
+  - air-source heat pump
   - reverse-cycle defrost
-  - auxiliary heating
-  - field measurements
+  - field measurement uncertainty
+  - supply-air stratification
+  - timing boundary
+  - cold climate

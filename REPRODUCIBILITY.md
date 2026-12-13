@@ -25,11 +25,20 @@ python -m pytest -q
 ## Render the manuscript figures
 
 ```sh
+python figures_code/plot_measurement_schematic.py
+python figures_code/plot_ijr_measurement_figs.py
+```
+
+All six PDF and PNG manuscript figures (`Fig1_schematic` through `Fig6_forecasting`) are written to `figures_code/figures/` directly from the frozen audit tables in `measurement_boundaries/` and the 20-row Site 02 reference waveform (`measurement_boundaries/results/fig2a_site02_case_waveform.csv`). Neither raw DOE downloads nor trained model weights are required.
+
+To also regenerate the archived baseline figures:
+
+```sh
 python figures_code/plot_schematic.py
 python figures_code/plot_ijr_figs.py
 ```
 
-The seven PDF and PNG pairs are written to `figures_code/figures/`. Two panels also have SVG outputs. File stems are zero-based. Fig0 is the schematic and Fig5 is the three-case illustration (manuscript Fig. 6). The [60 plot coordinates](results/figure6_series.csv) come from existing held-out predictions and event tensors. The [exporter](figures_code/export_cases.py) checks their integrals against the Stage 2 case table. No trained weights are needed to draw these curves. Font substitution may change rendering on other machines.
+The baseline PDF and PNG pairs are written to `figures_code/figures/`. Two panels also have SVG outputs. File stems are zero-based. Fig0 is the schematic and Fig5 is the three-case illustration. The [60 plot coordinates](results/figure6_series.csv) come from existing held-out predictions and event tensors. The [exporter](figures_code/export_cases.py) checks their integrals against the Stage 2 case table. No trained weights are needed to draw these curves. Font substitution may change rendering on other machines.
 
 ## Rebuild from DOE archives
 
