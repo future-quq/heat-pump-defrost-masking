@@ -1,0 +1,4 @@
+# The release inventory covers exact bytes across OSes, including CSV and source.
+* -text
+*.png binary
+*.gz binary

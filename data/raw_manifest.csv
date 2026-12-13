@@ -1,0 +1,13 @@
+file,url,bytes,sha256,status
+site_1_hp_data_all.zip,https://heatpumpdata.energy.gov/system/files/data/2024-09/site_1_hp_data_all.zip,282618099,4b6cbda27a1cf1aedc2fbbf4d7ca6ec50dd4440ac06aa3c7280c3564583f4bbc,ok
+site_2_hp_data_all.zip,https://heatpumpdata.energy.gov/system/files/data/2024-09/site_2_hp_data_all.zip,498183610,e5a35bd4b0923b87da482854ee5195e6733ca7925c6855f05f4024d1cce9f11a,ok
+site_3_hp_data_all.zip,https://heatpumpdata.energy.gov/system/files/data/2024-09/site_3_hp_data_all.zip,549308374,cd5309fc2807643e1c6b1c4c5c734f65287b5f3185d073b71488636602c9164c,ok
+site_4_hp_data_all.zip,https://heatpumpdata.energy.gov/system/files/data/2024-09/site_4_hp_data_all.zip,276777079,980710b4cfe74ec3c615bbc83166e6c2df09711d88b6de3cdaf948840846f394,ok
+site_5_hp_data_all.zip,https://heatpumpdata.energy.gov/system/files/data/2024-09/site_5_hp_data_all.zip,475274084,0d3a0e50bc4c43ec453fc3b21d5f43eaf1850e3bc046ed7d6bb5b84521cee61e,ok
+site_6_hp_data_all.zip,https://heatpumpdata.energy.gov/system/files/data/2024-09/site_6_hp_data_all.zip,440634767,ee643018d0416f476e31163f84c900d7918c27b1611a9ebf8381aac677a95fe6,ok
+site_7_hp_data_all.zip,https://heatpumpdata.energy.gov/system/files/data/2024-09/site_7_hp_data_all.zip,267882228,1169389459cf1a586fe6ca066047b75aa7dff561eb1445e7549f8678206e8c3b,ok
+site_8_hp_data_all.zip,https://heatpumpdata.energy.gov/system/files/data/2024-09/site_8_hp_data_all.zip,428846039,ab8a351433afeccbc1f192c85ab2328315366b5ee69910855da5f6eadcc3ec20,ok
+site_10_hp_data_all.zip,https://heatpumpdata.energy.gov/system/files/data/2024-09/site_10_hp_data_all.zip,335303089,cec176d54c98f76a802a2bd793fb032c2c064371af5265d6e3c7091becd0987e,ok
+site_11_hp_data_all.zip,https://heatpumpdata.energy.gov/system/files/data/2024-09/site_11_hp_data_all.zip,164372580,ef85c3a5a83922fceffe78b0e62ffb42ad53794b5f517d96feeb8f9171f221ce,ok
+site_12_hp_data_all.zip,https://heatpumpdata.energy.gov/system/files/data/2024-09/site_12_hp_data_all.zip,127804392,40061cb324e46ca5aa73eb32143249256ebdc8ef1bd18cd8e790d1977a79c50e,ok
+site_13_hp_data_all.zip,https://heatpumpdata.energy.gov/system/files/data/2024-12/site_13_hp_data_all.zip,179901372,fc0e60bedf89f62a67d3c5476fd486d38dae346e723e43fb86d4f60dfddab70b,ok
